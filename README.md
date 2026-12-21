@@ -117,11 +117,11 @@ then suggest the smallest experiment I can try in 10 minutes.
 ## Want this to run by itself? · تبيها تشتغل لحالها؟
 
 These prompts work, but you have to remember to use them.
-**[Rafiq](https://github.com/hcintengage-ai/rafiq)** is a Claude Desktop extension that does it for you: it keeps your daily plan, runs the focus timer and reminds you to take breaks, reviews the files you changed, and closes your day with a summary.
+**[Rafiq](https://github.com/getrafeeq/rafiq)** is a Claude Desktop extension that does it for you: it keeps your daily plan, runs the focus timer and reminds you to take breaks, reviews the files you changed, and closes your day with a summary.
 $10 one-time · [Get Rafiq](https://getrafeeq.netlify.app/en/?ref=kit)
 
 الأوامر هذي تشتغل، بس لازم تتذكر تستخدمها.
-**[رفيق](https://github.com/hcintengage-ai/rafiq)** إضافة لـ Claude Desktop تسويها عنك: تحفظ خطة يومك، وتشغّل مؤقت التركيز وتذكّرك بالراحة، وتراجع الملفات اللي غيّرتها، وتختم يومك بملخص.
+**[رفيق](https://github.com/getrafeeq/rafiq)** إضافة لـ Claude Desktop تسويها عنك: تحفظ خطة يومك، وتشغّل مؤقت التركيز وتذكّرك بالراحة، وتراجع الملفات اللي غيّرتها، وتختم يومك بملخص.
 10 دولار مرة وحدة · [احصل على رفيق](https://getrafeeq.netlify.app/?ref=kit)
 
 ---
