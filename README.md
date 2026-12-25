@@ -60,6 +60,22 @@ Ask me 3 short questions that will help me find the cause,
 then suggest the smallest experiment I can try in 10 minutes.
 ```
 
+### Exam prompts · أوامر الاختبارات
+
+#### 1. Study plan until the exam
+```
+I have a [subject] exam on [date] covering [chapters].
+I can study [X] hours a day.
+Split it across the days as small tasks, and keep the last day for review and practice questions only.
+```
+
+#### 2. Quiz me instead of explaining
+```
+Here are my notes: [paste notes].
+Ask me 5 questions, one at a time, and wait for my answer.
+After each answer, tell me what I missed.
+```
+
 ---
 
 ## العربية
@@ -110,6 +126,22 @@ then suggest the smallest experiment I can try in 10 minutes.
 لي [المدة] عالق في [المشكلة].
 اسألني ٣ أسئلة قصيرة تساعدني ألقى السبب،
 وبعدها اقترح أصغر تجربة أقدر أسويها في ١٠ دقايق.
+```
+
+### Exam prompts · أوامر الاختبارات
+
+#### 1. خطة مذاكرة حتى الاختبار
+```
+عندي اختبار [المادة] يوم [التاريخ]، والمطلوب: [الفصول].
+أقدر أذاكر [عدد] ساعات باليوم.
+قسّمها لي على الأيام بمهام صغيرة، وخل آخر يوم للمراجعة وحل الأسئلة فقط.
+```
+
+#### 2. اختبرني بدل ما تشرح لي
+```
+هذا ملخصي: [الصق الملخص].
+اسألني 5 أسئلة، سؤال سؤال، وانتظر جوابي.
+بعد كل جواب قل لي وش الناقص.
 ```
 
 ---
